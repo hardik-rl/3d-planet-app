@@ -29,7 +29,7 @@ Technology	Purpose
 ⚙️ Setup Instructions
 
 1️⃣ Clone the repository
-git clone https://github.com/your-username/planet-app.git
+git clone https://github.com/hardik-rl/3d-planet-app.git
 cd planet-app
 
 2️⃣ Install dependencies
