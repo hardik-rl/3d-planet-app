@@ -188,6 +188,9 @@ ul.nav-links:last-child {
   align-items: center;
   z-index: 11111;
 }
+.planet-left span, .planet-right span {
+    margin-top: -30px;
+}
 
 .planet-left {
   left: -60px;
@@ -226,7 +229,7 @@ ul.nav-links:last-child {
 .circle-modal {
   position: absolute !important;
   inset: 0;
-  top: -20px;
+  top: 0;
   /* height: 100vh !important; */
 }
 

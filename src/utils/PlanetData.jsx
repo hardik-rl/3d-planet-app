@@ -10,7 +10,7 @@ export const planetsData = [
     climate: "Polar",
     texture: "/textures/purple_planet.png",
     colorKey: "purple_planet",
-    icon: "/textures/purple_planet.png",
+    icon: "/textures/1.png",
 
   },
   {
@@ -23,7 +23,7 @@ export const planetsData = [
     climate: "Tropical",
     texture: "/textures/yellow_planet_3.png",
     colorKey: "yellow", // add this
-    icon: "/textures/yellow_planet_3.png",
+    icon: "/textures/2.png",
      bg: "linear-gradient(180deg, #1c0b00, #2b1200)" 
 
 
@@ -38,7 +38,7 @@ export const planetsData = [
     climate: "Frozen",
     texture: "/textures/purple_planet_2.png",
     colorKey: "blue", // add this
-    icon: "/textures/purple_planet_2.png"
+    icon: "/textures/3.png"
 
 
   },
